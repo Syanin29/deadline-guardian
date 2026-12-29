@@ -1,0 +1,1 @@
+{"name":"deadline-guardian","version":"1.0.0","type":"module","license":"MIT","scripts":{"start":"node agent.mjs --serve","demo":"node agent.mjs","test":"node --test test.mjs"}}
